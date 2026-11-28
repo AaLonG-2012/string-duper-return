@@ -1,0 +1,25 @@
+{
+	"schemaVersion": 1,
+	"id": "string-duper-return",
+	"version": "${version}",
+	"name": "String Duper Return",
+	"description": "Brings back the classic tripwire string duplication bug on Minecraft 26.3. Server-side logic only.",
+	"authors": [
+		"AaLonG-2012"
+	],
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.stringduperreturn.StringDuperReturn"
+		]
+	},
+	"mixins": [
+		"string-duper-return.mixins.json"
+	],
+	"depends": {
+		"minecraft": "~26.3",
+		"fabricloader": ">=0.20.1",
+		"java": ">=25"
+	}
+}
